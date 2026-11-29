@@ -1,0 +1,32 @@
+.suggestion-container{
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+}
+
+.suggestion-card{
+
+    background:#fff;
+    border-radius:15px;
+    padding:25px;
+    margin:20px 0;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.suggestion-card h2{
+
+    color:#2e7d32;
+
+}
+
+.suggestion-card button{
+
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+
+}

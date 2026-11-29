@@ -1,0 +1,90 @@
+.myreports-page{
+
+    min-height:100vh;
+    padding:40px;
+    background:#f1f5f9;
+
+}
+
+
+.myreports-page h1{
+
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:30px;
+
+}
+
+
+
+.report-card{
+
+    background:white;
+
+    max-width:600px;
+
+    margin:20px auto;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+
+}
+
+
+
+.report-card h2{
+
+    color:#2563eb;
+
+}
+
+
+
+.report-card p{
+
+    color:#555;
+
+    line-height:1.6;
+
+}
+
+
+
+.status{
+
+    margin-top:15px;
+
+    font-weight:600;
+
+}
+
+
+
+.status span{
+
+    margin-left:10px;
+
+    background:#fef3c7;
+
+    color:#92400e;
+
+    padding:5px 15px;
+
+    border-radius:20px;
+
+}
+
+
+
+.report-card small{
+
+    display:block;
+
+    margin-top:15px;
+
+    color:#777;
+
+}

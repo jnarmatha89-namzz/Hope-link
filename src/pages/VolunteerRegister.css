@@ -1,0 +1,359 @@
+/* ========================================
+   VOLUNTEER REGISTER PAGE
+======================================== */
+
+.volunteer-register {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(37, 99, 235, 0.12),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(16, 185, 129, 0.12),
+      transparent 35%
+    ),
+    #f5f7fb;
+
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+/* ========================================
+   REGISTER CARD
+======================================== */
+
+.register-card {
+  width: 100%;
+  max-width: 500px;
+
+  background: #ffffff;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  box-sizing: border-box;
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.08);
+
+  border: 1px solid #e5e7eb;
+}
+
+
+/* ========================================
+   HEADING
+======================================== */
+
+.register-card h1 {
+  margin: 0;
+
+  text-align: center;
+
+  color: #172033;
+
+  font-size: 30px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+}
+
+
+/* ========================================
+   DESCRIPTION
+======================================== */
+
+.register-card > p {
+  margin: 10px 0 28px;
+
+  text-align: center;
+
+  color: #64748b;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+
+/* ========================================
+   FORM
+======================================== */
+
+.register-card form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+
+/* ========================================
+   INPUT FIELDS
+======================================== */
+
+.register-card input[type="text"],
+.register-card input[type="email"],
+.register-card input[type="password"] {
+  width: 100%;
+
+  height: 50px;
+
+  padding: 0 15px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #dbe1ea;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #f8fafc;
+
+  color: #172033;
+
+  font-size: 14px;
+
+  transition: all 0.25s ease;
+}
+
+
+/* Placeholder */
+
+.register-card input::placeholder {
+  color: #94a3b8;
+}
+
+
+/* Focus */
+
+.register-card input[type="text"]:focus,
+.register-card input[type="email"]:focus,
+.register-card input[type="password"]:focus {
+  background: #ffffff;
+
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+/* ========================================
+   PHOTO UPLOAD
+======================================== */
+
+.photo-upload {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+  margin-bottom: 3px;
+}
+
+
+/* Photo label */
+
+.photo-upload label {
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #334155;
+}
+
+
+/* File input */
+
+.photo-upload input[type="file"] {
+  width: 100%;
+
+  padding: 10px;
+
+  box-sizing: border-box;
+
+  border: 1px dashed #cbd5e1;
+
+  border-radius: 10px;
+
+  background: #f8fafc;
+
+  color: #475569;
+
+  font-size: 13px;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+
+/* File input hover */
+
+.photo-upload input[type="file"]:hover {
+  border-color: #2563eb;
+
+  background: #f1f5ff;
+}
+
+
+/* Selected file name */
+
+.photo-name {
+  margin: 0;
+
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  background: #eff6ff;
+
+  color: #2563eb;
+
+  font-size: 12px;
+
+  word-break: break-word;
+}
+
+
+/* ========================================
+   REGISTER BUTTON
+======================================== */
+
+.register-card button {
+  width: 100%;
+
+  height: 52px;
+
+  margin-top: 5px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* Hover */
+
+.register-card button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 22px rgba(37, 99, 235, 0.25);
+}
+
+
+/* Click */
+
+.register-card button:active {
+  transform: translateY(0);
+}
+
+
+/* ========================================
+   LOGIN LINK
+======================================== */
+
+.login-link {
+  margin-top: 22px;
+
+  text-align: center;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+
+.login-link a {
+  margin-left: 5px;
+
+  color: #2563eb;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+
+.login-link a:hover {
+  color: #1d4ed8;
+
+  text-decoration: underline;
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+  .volunteer-register {
+    padding: 25px 15px;
+  }
+
+  .register-card {
+    padding: 30px 22px;
+
+    border-radius: 16px;
+  }
+
+  .register-card h1 {
+    font-size: 25px;
+  }
+
+  .register-card > p {
+    font-size: 13px;
+
+    margin-bottom: 22px;
+  }
+
+  .register-card input[type="text"],
+  .register-card input[type="email"],
+  .register-card input[type="password"] {
+    height: 48px;
+  }
+
+  .register-card button {
+    height: 50px;
+  }
+}

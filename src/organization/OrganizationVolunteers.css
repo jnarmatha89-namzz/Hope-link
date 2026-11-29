@@ -1,0 +1,635 @@
+.organization-volunteers-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f8fc;
+}
+
+
+/* ================= HEADER ================= */
+
+.volunteers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.volunteers-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #123b67;
+}
+
+.volunteers-header p {
+  margin-top: 7px;
+  color: #718096;
+  font-size: 15px;
+}
+
+
+/* ================= COUNT ================= */
+
+.volunteer-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 12px 18px;
+
+  background: white;
+
+  border-radius: 12px;
+
+  color: #1769aa;
+
+  font-weight: 600;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ================= GRID ================= */
+
+.volunteers-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(310px, 1fr)
+    );
+
+  gap: 25px;
+}
+
+
+/* ================= CARD ================= */
+
+.volunteer-card {
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 25px;
+
+  box-shadow:
+    0 8px 25px
+    rgba(31, 71, 110, 0.08);
+
+  border: 1px solid #e7edf5;
+
+  transition: 0.3s;
+}
+
+.volunteer-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 14px 30px
+    rgba(31, 71, 110, 0.13);
+}
+
+
+/* ================= TOP ================= */
+
+.volunteer-card-top {
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  margin-bottom: 22px;
+}
+
+
+/* ================= PHOTO ================= */
+
+.volunteer-photo {
+  width: 70px;
+  height: 70px;
+
+  border-radius: 50%;
+
+  overflow: hidden;
+
+  flex-shrink: 0;
+
+  background: #e8f1fb;
+}
+
+.volunteer-photo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.volunteer-placeholder {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+
+  font-weight: 700;
+
+  color: #1769aa;
+}
+
+
+/* ================= BASIC ================= */
+
+.volunteer-basic h2 {
+  margin: 0 0 6px;
+
+  font-size: 20px;
+
+  color: #163b5c;
+}
+
+.volunteer-id {
+  font-size: 13px;
+
+  font-weight: 700;
+
+  color: #1769aa;
+}
+
+
+/* ================= DETAILS ================= */
+
+.volunteer-details {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 13px;
+
+  border-top: 1px solid #edf1f5;
+
+  padding-top: 18px;
+}
+
+.detail-row {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 11px;
+}
+
+.detail-row svg {
+  color: #1769aa;
+
+  margin-top: 2px;
+
+  flex-shrink: 0;
+}
+
+.detail-row div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+
+  min-width: 0;
+}
+
+.detail-row span {
+  font-size: 11px;
+
+  color: #8995a5;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+.detail-row strong {
+  font-size: 14px;
+
+  color: #34495e;
+
+  word-break: break-word;
+}
+
+
+/* ================= STATUS ================= */
+
+.volunteer-status {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin: 20px 0;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  color: #218c5a;
+}
+
+.volunteer-status span {
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+
+  background: #25b86f;
+}
+
+
+/* ================= BUTTON ================= */
+
+.view-volunteer-btn {
+  width: 100%;
+
+  border: none;
+
+  padding: 13px;
+
+  border-radius: 10px;
+
+  background: #1769aa;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  transition: 0.3s;
+}
+
+.view-volunteer-btn:hover {
+  background: #125589;
+}
+
+
+/* ================= LOADING ================= */
+
+.volunteers-loading {
+  min-height: 300px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: #718096;
+
+  gap: 12px;
+}
+
+
+/* ================= EMPTY ================= */
+
+.no-volunteers {
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 70px 20px;
+
+  text-align: center;
+
+  box-shadow:
+    0 8px 25px
+    rgba(0, 0, 0, 0.05);
+}
+
+.no-volunteer-icon {
+  width: 80px;
+  height: 80px;
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #eaf3fb;
+
+  color: #1769aa;
+}
+
+.no-volunteers h2 {
+  color: #163b5c;
+
+  margin-top: 20px;
+}
+
+.no-volunteers p {
+  color: #7b8794;
+}
+
+
+/* ==================================================
+   MODAL
+================================================== */
+
+.volunteer-modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background:
+    rgba(8, 25, 42, 0.65);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 20px;
+
+  z-index: 9999;
+}
+
+
+.volunteer-id-modal {
+  width: 100%;
+
+  max-width: 480px;
+
+  max-height: 90vh;
+
+  overflow-y: auto;
+
+  background: white;
+
+  border-radius: 22px;
+
+  padding: 28px;
+
+  box-shadow:
+    0 25px 70px
+    rgba(0, 0, 0, 0.25);
+}
+
+
+/* ================= MODAL HEADER ================= */
+
+.modal-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  padding-bottom: 20px;
+
+  border-bottom: 1px solid #e9eef4;
+}
+
+.modal-header h2 {
+  margin: 0;
+
+  font-size: 24px;
+
+  color: #1769aa;
+}
+
+.modal-header h2 span {
+  color: #21a366;
+}
+
+.modal-header p {
+  margin: 4px 0 0;
+
+  color: #7b8794;
+
+  font-size: 13px;
+}
+
+.modal-close {
+  border: none;
+
+  background: #f0f4f8;
+
+  width: 36px;
+  height: 36px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+
+  color: #536273;
+}
+
+
+/* ================= MODAL PROFILE ================= */
+
+.modal-profile {
+  text-align: center;
+
+  padding: 25px 0;
+}
+
+.modal-photo {
+  width: 105px;
+  height: 105px;
+
+  margin: auto;
+
+  border-radius: 50%;
+
+  overflow: hidden;
+
+  border: 5px solid #e7f1fa;
+}
+
+.modal-photo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.modal-placeholder {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  background: #eaf3fb;
+
+  color: #1769aa;
+
+  font-size: 38px;
+
+  font-weight: 700;
+}
+
+.modal-profile h2 {
+  margin: 14px 0 5px;
+
+  color: #173f61;
+}
+
+.modal-profile span {
+  font-size: 14px;
+
+  color: #1769aa;
+
+  font-weight: 700;
+}
+
+
+/* ================= MODAL DETAILS ================= */
+
+.modal-details {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 16px;
+
+  background: #f7fafd;
+
+  padding: 20px;
+
+  border-radius: 15px;
+}
+
+.modal-details div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.modal-details span {
+  font-size: 10px;
+
+  text-transform: uppercase;
+
+  color: #8b98a7;
+
+  letter-spacing: 0.5px;
+}
+
+.modal-details strong {
+  font-size: 13px;
+
+  color: #34495e;
+
+  word-break: break-word;
+}
+
+
+/* ================= MODAL STATUS ================= */
+
+.modal-status {
+  margin-top: 20px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  background: #e9f8f0;
+
+  color: #218c5a;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+
+/* ================= CLOSE BUTTON ================= */
+
+.close-modal-btn {
+  width: 100%;
+
+  margin-top: 15px;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #edf1f5;
+
+  color: #34495e;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.close-modal-btn:hover {
+  background: #dfe6ed;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 700px) {
+
+  .organization-volunteers-page {
+    padding: 20px;
+  }
+
+  .volunteers-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+
+  .volunteers-header h1 {
+    font-size: 25px;
+  }
+
+  .modal-details {
+    grid-template-columns: 1fr;
+  }
+
+}
